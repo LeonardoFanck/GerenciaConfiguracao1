@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Repositorio\\Gerencia_Configuracao\\RegistroReceitas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3B09992B-C6D6-4A94-AF57-8BE91ED0D5BD}|RegistroReceitas\\RegistroReceitas.csproj|f:\\repositorio\\gerencia_configuracao\\registroreceitas\\registroreceitas\\views\\receitas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3B09992B-C6D6-4A94-AF57-8BE91ED0D5BD}|RegistroReceitas\\RegistroReceitas.csproj|solutionrelative:registroreceitas\\views\\receitas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B09992B-C6D6-4A94-AF57-8BE91ED0D5BD}|RegistroReceitas\\RegistroReceitas.csproj|f:\\repositorio\\gerencia_configuracao\\registroreceitas\\registroreceitas\\views\\receitas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3B09992B-C6D6-4A94-AF57-8BE91ED0D5BD}|RegistroReceitas\\RegistroReceitas.csproj|solutionrelative:registroreceitas\\views\\receitas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B09992B-C6D6-4A94-AF57-8BE91ED0D5BD}|RegistroReceitas\\RegistroReceitas.csproj|f:\\repositorio\\gerencia_configuracao\\registroreceitas\\registroreceitas\\models\\receita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B09992B-C6D6-4A94-AF57-8BE91ED0D5BD}|RegistroReceitas\\RegistroReceitas.csproj|solutionrelative:registroreceitas\\models\\receita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B09992B-C6D6-4A94-AF57-8BE91ED0D5BD}|RegistroReceitas\\RegistroReceitas.csproj|f:\\repositorio\\gerencia_configuracao\\registroreceitas\\registroreceitas\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3B09992B-C6D6-4A94-AF57-8BE91ED0D5BD}|RegistroReceitas\\RegistroReceitas.csproj|solutionrelative:registroreceitas\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 282,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "F:\\Repositorio\\Gerencia_Configuracao\\RegistroReceitas\\RegistroReceitas\\Views\\Receitas\\Create.cshtml",
+              "RelativeDocumentMoniker": "RegistroReceitas\\Views\\Receitas\\Create.cshtml",
+              "ToolTip": "F:\\Repositorio\\Gerencia_Configuracao\\RegistroReceitas\\RegistroReceitas\\Views\\Receitas\\Create.cshtml",
+              "RelativeToolTip": "RegistroReceitas\\Views\\Receitas\\Create.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-01T01:04:59.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "F:\\Repositorio\\Gerencia_Configuracao\\RegistroReceitas\\RegistroReceitas\\Views\\Receitas\\Edit.cshtml",
+              "RelativeDocumentMoniker": "RegistroReceitas\\Views\\Receitas\\Edit.cshtml",
+              "ToolTip": "F:\\Repositorio\\Gerencia_Configuracao\\RegistroReceitas\\RegistroReceitas\\Views\\Receitas\\Edit.cshtml",
+              "RelativeToolTip": "RegistroReceitas\\Views\\Receitas\\Edit.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-01T01:04:54.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Receita.cs",
+              "DocumentMoniker": "F:\\Repositorio\\Gerencia_Configuracao\\RegistroReceitas\\RegistroReceitas\\Models\\Receita.cs",
+              "RelativeDocumentMoniker": "RegistroReceitas\\Models\\Receita.cs",
+              "ToolTip": "F:\\Repositorio\\Gerencia_Configuracao\\RegistroReceitas\\RegistroReceitas\\Models\\Receita.cs",
+              "RelativeToolTip": "RegistroReceitas\\Models\\Receita.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T01:02:45.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\Repositorio\\Gerencia_Configuracao\\RegistroReceitas\\RegistroReceitas\\appsettings.json",
+              "RelativeDocumentMoniker": "RegistroReceitas\\appsettings.json",
+              "ToolTip": "F:\\Repositorio\\Gerencia_Configuracao\\RegistroReceitas\\RegistroReceitas\\appsettings.json",
+              "RelativeToolTip": "RegistroReceitas\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-01T00:37:09.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{ce0010b1-93a1-33bb-8d9c-bcc1bf6c4873}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c2a18b40-6ff3-3d71-b282-8737b5098a24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{13b29bd0-3807-335c-9cad-ba55364c29cb}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 166,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d98f7c4d-b652-422c-bcdf-3d0e2b2da2c1}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
